@@ -136,3 +136,14 @@ setInterval(() => {
 }, 6000);
 
 update();
+
+
+// Keyboard controls: 1–3 select a mirror, arrows rotate it, and R restarts the watch.
+document.addEventListener('keydown', (event) => {
+  if (event.target.matches('input, textarea, select, [contenteditable=true]')) return;
+  const choices = { '1': 'a', '2': 'b', '3': 'c' };
+  if (choices[event.key]) { choose(choices[event.key]); return; }
+  if (event.key === 'ArrowLeft') { event.preventDefault(); turn(-5); }
+  if (event.key === 'ArrowRight') { event.preventDefault(); turn(5); }
+  if (event.key.toLowerCase() === 'r') restart();
+});
