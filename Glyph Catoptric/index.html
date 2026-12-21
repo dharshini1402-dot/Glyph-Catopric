@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211b17">
+  <title>Catoptric — The Quiet Alignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="wordmark" href="#" aria-label="Catoptric home"><span class="mark">✳</span> CATOPTRIC</a><div class="session"><span class="live-dot"></span> COURT 03 <i></i> FIELD LINK STABLE</div><button class="sound-toggle" id="soundToggle" aria-pressed="false" title="Toggle interface sound">SOUND OFF</button></header>
+    <section class="intro"><div><p class="eyebrow">FIELD OPERATION <b>·</b> WESTERN COURT</p><h1>The Quiet<br><em>Alignment.</em></h1><p class="lede">Thread the sunlight through the monoliths. Keep the central walk asleep.</p></div><div class="sun-readout"><div class="sun-icon">☼</div><div><span class="micro">SOLAR WINDOW</span><strong id="windowTime">08:42</strong><small>LOCAL · MORNING WATCH</small></div></div></section>
+    <section class="mission"><div><span class="micro">YOUR OBJECTIVE</span><strong>Align all three mirrors, then hold the beam on the receiver for 5 seconds.</strong></div><div class="game-stats"><span>TIME <b id="timeLeft">90</b>s</span><span>NOISE <b id="noiseMeter">0</b>%</span><button id="restartButton">RESTART ↻</button></div></section>
+    <section class="layout">
+      <div class="court-card"><div class="card-head"><div><span class="micro">LIVE COURT MODEL</span><h2>Obelisk network</h2></div><span class="live-tag"><i></i> LIVE</span></div>
+        <div class="scene" id="scene" aria-label="Top-down sandstone court with three adjustable obelisks and one solar receiver">
+          <div class="court-label label-north">NORTH WALL <span>· 048°</span></div><div class="court-label label-south">CENTRAL WALKWAY <span>· QUIET ZONE</span></div><div class="walkway"></div><div class="receiver" id="receiver"><span>◎</span><small>RECEIVER</small></div>
+          <div class="beam beam-a" id="beamA"></div><div class="beam beam-b" id="beamB"></div><div class="beam beam-c" id="beamC"></div>
+          <button class="obelisk ob-a active" data-ob="a" aria-label="Select obelisk A"><span class="obelisk-core">A</span><span class="obs-label">01 · FIRST BOUNCE</span><span class="rotation">↻ <b id="angleA">24°</b></span></button>
+          <button class="obelisk ob-b" data-ob="b" aria-label="Select obelisk B"><span class="obelisk-core">B</span><span class="obs-label">02 · SECOND BOUNCE</span><span class="rotation">↻ <b id="angleB">118°</b></span></button>
+          <button class="obelisk ob-c" data-ob="c" aria-label="Select obelisk C"><span class="obelisk-core">C</span><span class="obs-label">03 · FINAL BOUNCE</span><span class="rotation">↻ <b id="angleC">276°</b></span></button>
+          <div class="sentinel sentinel-one"><span class="sentinel-cone"></span><span class="sentinel-icon">♟</span><small>WATCH 01</small></div><div class="sentinel sentinel-two"><span class="sentinel-cone"></span><span class="sentinel-icon">♟</span><small>WATCH 02</small></div>
+          <div class="scene-compass">N <span>↑</span></div>
+        </div>
+        <div class="scene-foot"><span><i class="legend-sun"></i> SUN PATH</span><span><i class="legend-beam"></i> REFLECTED BEAM</span><span><i class="legend-walk"></i> SENTINEL PATROL</span><span class="scale">COURT 36 × 52 M</span></div>
+      </div>
+      <aside class="controls">
+        <div class="control-card"><div class="card-head"><div><span class="micro">SELECTED MIRROR</span><h2 id="selectedTitle">Obelisk 01</h2></div><span class="stone-stamp">A</span></div><p class="control-copy">Adjust the etched face to catch and pass the beam.</p><label for="rotation">FACE ROTATION <span id="rotationDisplay">24°</span></label><input id="rotation" type="range" min="0" max="359" value="24"><div class="range-markers"><span>000°</span><span>180°</span><span>359°</span></div><div class="button-row"><button class="nudge" id="turnLeft" aria-label="Rotate counterclockwise">↶ 5°</button><button class="nudge" id="turnRight" aria-label="Rotate clockwise">↷ 5°</button></div>
+          <div class="divider"></div><div class="wind-head"><span class="micro">DESERT WIND</span><span class="wind-status" id="windStatus">EASING</span></div><div class="wind-row"><div class="wind-glyph">≋</div><div class="wind-meter"><div class="wind-label"><b id="windSpeed">12</b> <small>KM/H</small><span id="windDirection">ENE ↗</span></div><div class="wind-track"><i id="windFill"></i></div></div></div><div class="wind-advice" id="windAdvice">A calm pocket is opening. Adjust now.</div>
+        </div>
+        <div class="status-card"><div class="status-top"><span class="micro">RECEIVER STATUS</span><span class="status-value" id="statusValue">ALIGNING</span></div><div class="progress"><i id="progressBar"></i></div><div class="status-bottom"><span>BEAM INTENSITY</span><b id="intensity">34%</b></div><div class="noise-row"><span>WALKWAY NOISE</span><span class="noise-value"><i></i><b id="noise">LOW</b></span></div><button class="lock-button" id="lockButton">HOLD ALIGNMENT <span>↗</span></button><p class="lock-note" id="lockNote">Receiver needs a clean beam before you can lock.</p></div>
+      </aside>
+    </section>
+    <footer><span>ARCHIVE OF THE SUNKEEPERS</span><span>DESERT COURT SYSTEMS <b>·</b> REV. 04</span><span id="eventLog">WIND SHIFT IN ~12 SECONDS</span></footer>
+  </main><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="script.js"></script>
+</body></html>
