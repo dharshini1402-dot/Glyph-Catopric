@@ -7,3 +7,5 @@
 @media(max-width:600px){.mission{align-items:flex-start;flex-direction:column;gap:10px}.game-stats{width:100%;justify-content:space-between}.mission strong{line-height:1.5}}
 
 footer::after{content:'KEYS 1–3 SELECT · ← / → ROTATE · R RESTART';color:#b99a64;font-size:7px;letter-spacing:.6px}
+
+.obelisk:focus-visible,.nudge:focus-visible,.lock-button:focus-visible,.game-stats button:focus-visible,.sound-toggle:focus-visible{outline:2px solid #fff0bd;outline-offset:4px}.obelisk:focus-visible{z-index:8}input[type=range]:focus-visible{outline:1px solid #e6c87e;outline-offset:6px}
